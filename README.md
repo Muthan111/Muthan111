@@ -17,7 +17,7 @@ Application that extracts text from PDFs and images, containerized with Docker. 
 
 ## Testing and Automation
 
-- Wrote and maintained 162 automated API tests in n8n covering trade accounts, shares, pledges, orders, and cash accounts (FineXa Tech)
+- Wrote and maintained automated API tests in n8n covering several project features(FineXa Tech)
 - Built custom n8n nodes in TypeScript and Docker so tests can check endpoints without manual scripting
 - Test tooling: Jest, Supertest, pytest
 
